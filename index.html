@@ -45,6 +45,16 @@ dl{margin:0;border-top:1px solid var(--line)}
 dl div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 dt{font:500 13px/1.65 var(--mono);color:var(--ink)}
 dd{margin:0}
+.vk{margin:22px 0 0;background:var(--plate);border:1px solid var(--line);border-radius:6px;padding:18px 20px 16px}
+.vk ol{list-style:none;margin:0;padding:0;font:400 13.5px/1.5 var(--mono)}
+.vk li{display:grid;grid-template-columns:26px minmax(0,15.5em) 1fr;gap:12px;align-items:baseline;padding:5px 0;color:var(--faint)}
+.vk li.r{color:var(--ink)}
+.vk li .f.i1{padding-left:16px}.vk li .f.i2{padding-left:32px}
+.vk li i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:11.5px;color:var(--faint);border:1px solid var(--line)}
+.vk li.r i{background:var(--accent);border-color:var(--accent);color:#08080a;font-weight:500}
+.vk li em{font-style:normal;font-size:12.5px;color:var(--muted)}
+.vk li:not(.r) em{color:var(--faint)}
+@media (max-width:600px){.vk{padding:14px 12px}.vk li{grid-template-columns:24px 1fr}.vk li em{grid-column:2}.vk li em:empty{display:none}.vk li .f.i1{padding-left:10px}.vk li .f.i2{padding-left:20px}}
 @media (max-width:600px){body{padding:40px 18px 64px}h1{font-size:36px}.hd{grid-template-columns:34px 1fr}section{margin-top:56px}dl div{grid-template-columns:1fr;gap:2px}}
 
 .lucy .hd h2{font-size:27px}
@@ -235,10 +245,24 @@ T  = max(0.45 s, √(5.77·d / 1200), 1.875·d / 300)   <span>neck turn time for
 <p class="lbl" data-i18n="how">How it works</p><dl><div><dt data-i18n="h1t">Routing</dt><dd data-i18n="h1d">Three maps (Me, Vault Map, Skill Map) send each task to one file.</dd></div><div><dt data-i18n="h2t">Single source</dt><dd data-i18n="h2d">8 format specs; 13 skills link to them and never copy them.</dd></div><div><dt data-i18n="h3t">Scheduled</dt><dd data-i18n="h3d">18 runs a day, plus a daily janitor.</dd></div><div><dt data-i18n="h4t">Fails loudly</dt><dd data-i18n="h4d">A missing file stops the run. No guessing.</dd></div></dl>
 </section>
 <section id="p6">
-<div class="hd"><span class="no">07</span><h2 data-i18n="p6h">Vault Kit – Jarvis's core for friends</h2><p class="meta" data-i18n="p6m">Personal project · Dec 2026 · Claude Code · Obsidian · Markdown</p></div>
-<p class="t" data-i18n="p6t">Friends kept asking how my AI system works. Vault Kit is one file that rebuilds its core in their own folder. Claude Code asks five questions, takes the assistant's name and personality from them, and writes the notes it reads every session. The writing rules stay fixed; everything else is theirs to edit.</p>
-<p class="lbl" data-i18n="p6s">What it sets up</p><dl><div><dt data-i18n="k1t">Me.md</dt><dd data-i18n="k1d">Who the assistant is and what it knows about you. The main file, and yours to change.</dd></div><div><dt data-i18n="k2t">Routing</dt><dd data-i18n="k2d">A Vault Map sends each task to one file.</dd></div><div><dt data-i18n="k3t">Learning</dt><dd data-i18n="k3d">Proposes new facts at the end of a session and writes them only on a yes.</dd></div><div><dt data-i18n="k4t">Upkeep</dt><dd data-i18n="k4d">Upgrade and repair modes. Nothing is deleted without asking.</dd></div></dl>
-<p class="t"><a href="https://krishpmehta.github.io/vault-kit/">krishpmehta.github.io/vault-kit</a> · <a href="https://github.com/krishpmehta/vault-kit">GitHub</a></p>
+<div class="hd"><span class="no">07</span><h2 data-i18n="p6h">Vault Kit – Jarvis's core for friends</h2><p class="meta" data-i18n="p6m">Personal project · Dec 2026 · Claude Code · Markdown · MIT licence</p></div>
+<p class="t" data-i18n="p6t">Friends kept asking how my AI system works. Vault Kit is one markdown file that rebuilds its core in their own folder. They open the folder in Claude Code and send one sentence. Claude downloads the kit, asks five questions, and builds the notes it reads every session. Nobody installs anything else.</p>
+<figure class="vk" aria-label="Diagram: the files a session reads, in order">
+<ol>
+<li><span></span><span class="f">My Vault/</span><em></em></li>
+<li class="r"><i>1</i><span class="f i1">CLAUDE.md</span><em data-i18n="v1">loaded by Claude Code itself</em></li>
+<li class="r"><i>2</i><span class="f i1">Me.md</span><em data-i18n="v2">who the assistant is, who you are, the rules</em></li>
+<li><span></span><span class="f i1">System/</span><em></em></li>
+<li class="r"><i>3</i><span class="f i2">Vault Map.md</span><em data-i18n="v3">only when a task touches the notes</em></li>
+<li class="r"><i>4</i><span class="f i2">Formats/</span><em data-i18n="v4">the one format that task needs</em></li>
+<li><i>·</i><span class="f i1">Ideas/ Efforts/ Logs/</span><em data-i18n="v5">opened one file at a time, when asked</em></li>
+</ol>
+</figure>
+<p class="cap" data-i18n="p6c">What a session reads. Every file costs part of the user's plan limit, so the rest stays closed.</p>
+<p class="lbl" data-i18n="p6s">Design</p><dl><div><dt data-i18n="k1t">Me.md</dt><dd data-i18n="k1d">The main file: the assistant's name and personality, a short profile, hard rules and learned rules. Plain text the owner can edit in any editor.</dd></div><div><dt data-i18n="k5t">Fixed style</dt><dd data-i18n="k5d">The personality is free; my writing rules ship unchanged. Answer first, short sentences, a banned list of filler words. The personality may change word choice, never length.</dd></div><div><dt data-i18n="k3t">Learning</dt><dd data-i18n="k3d">At the end of a task it proposes facts worth keeping and writes them only on a yes. A correction made twice becomes a rule. Size caps keep Me.md short.</dd></div><div><dt data-i18n="k4t">Upkeep</dt><dd data-i18n="k4d">Upgrade adds only and shows each change first. Repair checks every note's frontmatter and restores missing files. Paths are relative, so the folder can move.</dd></div></dl>
+<p class="lbl" data-i18n="p6x">Testing</p>
+<p class="t" data-i18n="p6xt">Before release, Claude subagents ran the full setup as four simulated users: a nursing student new to tech, a developer (twice, with upgrade, repair and moving the folder) and a 71-year-old who had never used AI. Each round fed the next version, up to v1.4. The last run showed where a beginner stalls: the account, the folder dialog and the first paste. The guide now spells out each click.</p>
+<p class="t"><a href="https://github.com/krishpmehta/vault-kit">github.com/krishpmehta/vault-kit</a></p>
 </section>
 </main>
 <script>
@@ -264,13 +288,21 @@ p5m:"Eigenes Projekt · 2026 · Claude Code · Obsidian · Python · Telegram ·
 p5c:"Vault-Graph, 23. Sep. 2026 · 370 Dateien und Tags · 1.050 Links · nur die drei Einstiegs-Maps sind beschriftet",
 p5t:"Mein persönlicher KI-Mitarbeiter, nach dem Vorbild von JARVIS aus Iron Man. Er ist ein Claude-Code-Agent, der in LifeOS arbeitet, meinem Obsidian-Vault, auf meinem Laptop und einem ständig laufenden Linux-Server. Struktur, Regeln und Automatisierungen habe ich selbst entworfen.",
 p6h:"Vault Kit – Jarvis' Kern für Freunde",
-p6m:"Eigenes Projekt · Dez. 2026 · Claude Code · Obsidian · Markdown",
-p6t:"Freunde haben oft gefragt, wie mein KI-System funktioniert. Das Vault Kit ist eine Datei, die seinen Kern in ihrem eigenen Ordner nachbaut. Claude Code stellt fünf Fragen, übernimmt daraus Name und Persönlichkeit des Assistenten und schreibt die Notizen, die er in jeder Sitzung liest. Die Schreibregeln stehen fest; alles andere können sie frei ändern.",
-p6s:"Was es einrichtet",
-k1t:"Me.md",k1d:"Wer der Assistent ist und was er über dich weiß. Die Hauptdatei, die du frei ändern kannst.",
-k2t:"Routing",k2d:"Eine Vault Map leitet jede Aufgabe an genau eine Datei weiter.",
-k3t:"Lernen",k3d:"Schlägt am Ende einer Sitzung neue Fakten vor und schreibt sie erst nach einem Ja.",
-k4t:"Pflege",k4d:"Upgrade- und Reparaturmodus. Nichts wird ohne Nachfrage gelöscht.",
+p6m:"Eigenes Projekt · Dez. 2026 · Claude Code · Markdown · MIT-Lizenz",
+p6t:"Freunde haben oft gefragt, wie mein KI-System funktioniert. Das Vault Kit ist eine Markdown-Datei, die seinen Kern in ihrem eigenen Ordner nachbaut. Sie öffnen den Ordner in Claude Code und schicken einen Satz. Claude lädt das Kit herunter, stellt fünf Fragen und baut die Notizen, die es in jeder Sitzung liest. Sonst muss niemand etwas installieren.",
+v1:"lädt Claude Code von selbst",
+v2:"wer der Assistent ist, wer du bist, die Regeln",
+v3:"nur wenn eine Aufgabe die Notizen betrifft",
+v4:"das eine Format, das die Aufgabe braucht",
+v5:"einzeln geöffnet, nur auf Nachfrage",
+p6c:"Was eine Sitzung liest. Jede Datei kostet einen Teil des Nutzungslimits, also bleibt der Rest geschlossen.",
+p6s:"Aufbau",
+k1t:"Me.md",k1d:"Die Hauptdatei: Name und Persönlichkeit des Assistenten, ein kurzes Profil, feste und gelernte Regeln. Klartext, den man in jedem Editor ändern kann.",
+k5t:"Fester Stil",k5d:"Die Persönlichkeit ist frei; meine Schreibregeln bleiben unverändert. Antwort zuerst, kurze Sätze, eine Verbotsliste für Füllwörter. Die Persönlichkeit ändert die Wortwahl, nie die Länge.",
+k3t:"Lernen",k3d:"Am Ende einer Aufgabe schlägt es Fakten vor und schreibt sie erst nach einem Ja. Eine Korrektur, die zweimal kommt, wird zur Regel. Größengrenzen halten Me.md kurz.",
+k4t:"Pflege",k4d:"Ein Upgrade ergänzt nur und zeigt jede Änderung vorher. Die Reparatur prüft das Frontmatter jeder Notiz und stellt fehlende Dateien wieder her. Pfade sind relativ, der Ordner darf umziehen.",
+p6x:"Tests",
+p6xt:"Vor der Veröffentlichung haben Claude-Subagenten das ganze Setup als vier simulierte Nutzer durchgespielt: eine Pflegestudentin ohne Technikerfahrung, einen Entwickler (zweimal, mit Upgrade, Reparatur und Umzug des Ordners) und eine 71-Jährige, die noch nie KI benutzt hatte. Jede Runde floss in die nächste Version ein, bis v1.4. Der letzte Lauf zeigte, wo Einsteiger hängen bleiben: beim Konto, beim Ordnerdialog und beim ersten Einfügen. Die Anleitung beschreibt jetzt jeden Klick.",
 use:"Wofür ich ihn nutze",
 u1t:"Tagesablauf",u1d:"Ein gesprochenes Briefing um 07:00, ein stündliches Protokoll meiner Arbeit, ein Tagesabschluss um 23:30.",
 u2t:"Studium",u2d:"Klausuranalysen aus Altklausuren: Themenhäufigkeit, Aufgabentypen, Prognose. Dazu Skript-PDFs und Anki-Karten.",
