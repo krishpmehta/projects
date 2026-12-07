@@ -113,16 +113,16 @@ dd{margin:0}
 <li><a href="https://linkedin.com/in/krish-mehta30072007">linkedin.com/in/krish-mehta</a></li>
 <li><a href="https://github.com/krishpmehta">github.com/krishpmehta</a></li>
 </ul>
-<p class="note" data-i18n="note"><span>Disclaimer</span>This page was written by Jarvis, my personal AI employee (section 06). The projects in sections 02–05 are my own work, designed and built without AI. Lucy (01) was a team build at a 48-hour hackathon, where AI was one of our tools: Claude Code helped write the code and, through the Fusion API, the CAD. For this page the AI wrote the text and built the 3D viewer from the CAD files.</p>
+<p class="note" data-i18n="note"><span>Disclaimer</span>This page was written by Jarvis, my personal AI employee (section 06). The projects in sections 02–05 are my own work, designed and built without AI. Lucy (01) is a team hackathon build, made with Claude Code. The AI wrote this page and its 3D viewer.</p>
 </header>
 <main>
 <section id="lucy" class="lucy">
-<div class="hd"><span class="no">01</span><h2 data-i18n="lh">Lucy – a robot owl that watches you</h2><p class="meta" data-i18n="lm">KA:IGNITE hardware hackathon · KIT nova, Karlsruhe · 4–6 Dec 2026 · team of four · Raspberry Pi 5 · Python · Autodesk Fusion</p></div>
+<div class="hd"><span class="no">01</span><h2 data-i18n="lh">Lucy – a robot owl that watches you</h2><p class="meta" data-i18n="lm">KA:IGNITE hackathon, KIT · Dec 2026 · team of four · Raspberry Pi 5 · Python · Fusion</p></div>
 <div class="lucy-stage" data-model="assets/lucy/lucy.glb">
 <img class="ls-poster" src="assets/lucy/media/lucy-hero.jpg" alt="Lucy, a blue 3D-printed owl robot with a black mortarboard, in a dark studio" data-i18n-alt="lpa">
 <canvas aria-label="Interactive 3D model of Lucy"></canvas>
 <div class="ls-read" aria-hidden="true"><span><b data-i18n="lr1">mood</b> <i data-read="mood">–</i></span><span><b data-i18n="lr2">neck</b> <i data-read="neck">+00.0°</i></span><span><b data-i18n="lr3">wing</b> <i data-read="wing">−10.0°</i></span><span class="ls-wide"><b data-i18n="lr4">camera delay</b> <i data-read="delay">0.18 s</i></span><span class="ls-who" data-read="who" data-who="sim"><em data-w="you" data-i18n="lw1">following you</em><em data-w="sim" data-i18n="lw2">following a simulated visitor</em><em data-w="demo">demo</em></span></div>
-<p class="ls-hint" data-i18n="lhint">Move your cursor: Lucy follows it.<br>Click her for a pat · drag to orbit</p>
+<p class="ls-hint" data-i18n="lhint">Move the cursor: she follows.<br>Click to pat · drag to orbit</p>
 <div class="ls-ui"><div class="ls-moods" role="group" aria-label="Mood"><button type="button" data-mood="idle" aria-pressed="true" data-i18n="lb1">Watching</button><button type="button" data-mood="happy" aria-pressed="false" data-i18n="lb2">Happy</button><button type="button" data-mood="angry" aria-pressed="false" data-i18n="lb3">Angry</button><button type="button" data-mood="sad" aria-pressed="false" data-i18n="lb4">Sad</button></div><div class="ls-acts"><button type="button" data-act="wave" data-i18n="lb5">Wave at her</button><button type="button" data-act="explode" aria-pressed="false" data-i18n="lb6">Exploded view</button></div></div>
 <span class="ls-label" data-label="oak" data-i18n="lx1">OAK-D Lite · YOLOv8n on chip</span>
 <span class="ls-label" data-label="tft" data-i18n="lx2">2 × 1.8″ TFT eyes</span>
@@ -131,25 +131,25 @@ dd{margin:0}
 <span class="ls-label" data-label="wing" data-i18n="lx9">Wing</span>
 <p class="ls-status" data-status></p>
 </div>
-<p class="cap" data-i18n="lc">Live model from our Fusion CAD (Iteration 2): 20 printed parts with the servos, camera, Pi and displays inside. The head and wings run a JavaScript port of Lucy’s own motion code, fed by a simulated camera that, as on the robot, delivers 12.7 readings a second, each 0.21 s old. The eyes use the geometry of her TFT renderer.</p>
-<p class="t" data-i18n="lt">A desk-sized owl that notices you. Lucy follows a visitor with her head and eyes, flaps when she is happy, glares when you pull out your phone, and talks back through it. Four of us built her in 48 hours at KA:IGNITE, KIT’s hardware hackathon (Track 3, Personal Companion): a 3D-printed body, a Raspberry Pi 5, an OAK-D Lite camera in her mortarboard, two 1.8″ displays as eyes and three bus servos for the neck and wings.</p>
-<div class="lucy-video" data-yt="B_fTiL7LZuc"><button type="button" aria-label="Play the team’s demo video (loads YouTube)"><img src="assets/lucy/media/lucy-video.jpg" alt=""><span class="lv-play" aria-hidden="true"></span><span class="lv-label" data-i18n="lvl">Demo video by the team · 1:23 · plays from YouTube</span></button></div>
+<p class="cap" data-i18n="lc">Live model from our CAD, driven by a port of Lucy’s own motion code.</p>
+<p class="t" data-i18n="lt">A desk owl that watches you. Four of us built her in 48 hours at KIT’s hardware hackathon: printed body, Raspberry Pi 5, OAK-D Lite camera, two TFT eyes, three servos.</p>
+<div class="lucy-video" data-yt="B_fTiL7LZuc"><button type="button" aria-label="Play the team’s demo video (loads YouTube)"><img src="assets/lucy/media/lucy-video.jpg" alt=""><span class="lv-play" aria-hidden="true"></span><span class="lv-label" data-i18n="lvl">Team demo video · 1:23 · YouTube</span></button></div>
 <p class="lbl" data-i18n="lrr">The real robot</p>
 <div class="lucy-real">
-<figure><video src="assets/lucy/media/real-eyes.mp4" poster="assets/lucy/media/real-eyes.jpg" muted loop playsinline preload="none" aria-label="Lucy's TFT eyes blinking and glancing"></video><figcaption data-i18n="lrv1">Her eyes: two 1.8″ TFTs behind the printed glasses</figcaption></figure>
-<figure><video src="assets/lucy/media/real-view.mp4" poster="assets/lucy/media/real-view.jpg" muted loop playsinline preload="none" aria-label="Lucy at the demo table with Lucy's View on the screen behind her"></video><figcaption data-i18n="lrv2">Demo table: “Lucy’s View” behind her shows what she sees and feels</figcaption></figure>
-<figure><video src="assets/lucy/media/real-desk.mp4" poster="assets/lucy/media/real-desk.jpg" muted loop playsinline preload="none" aria-label="Lucy on the demo table, seen from around the room"></video><figcaption data-i18n="lrv3">On the demo table at KIT nova</figcaption></figure>
+<figure><video src="assets/lucy/media/real-eyes.mp4" poster="assets/lucy/media/real-eyes.jpg" muted loop playsinline preload="none" aria-label="Lucy's TFT eyes blinking and glancing"></video><figcaption data-i18n="lrv1">Her TFT eyes</figcaption></figure>
+<figure><video src="assets/lucy/media/real-view.mp4" poster="assets/lucy/media/real-view.jpg" muted loop playsinline preload="none" aria-label="Lucy at the demo table with Lucy's View on the screen behind her"></video><figcaption data-i18n="lrv2">Demo, with Lucy’s View behind</figcaption></figure>
+<figure><video src="assets/lucy/media/real-desk.mp4" poster="assets/lucy/media/real-desk.jpg" muted loop playsinline preload="none" aria-label="Lucy on the demo table, seen from around the room"></video><figcaption data-i18n="lrv3">On the demo table</figcaption></figure>
 </div>
 <div class="lucy-photos">
-<img src="assets/lucy/media/real-front.jpg" alt="The printed owl, mint green with orange feet and chest, black mortarboard and wings" data-i18n-alt="lra1" loading="lazy">
-<img src="assets/lucy/media/real-demo.jpg" alt="Lucy at the final demo under the slide: We stare at screens all day. Lucy stares back." data-i18n-alt="lra2" loading="lazy">
-<img src="assets/lucy/media/real-parts.jpg" alt="Orange parts fresh off a print bed" data-i18n-alt="lra3" loading="lazy">
-<img src="assets/lucy/media/real-printing.jpg" alt="A part printing on a Prusa CORE One" data-i18n-alt="lra4" loading="lazy">
-<img src="assets/lucy/media/real-pi.jpg" alt="The Raspberry Pi 5 and servo wiring in the black base" data-i18n-alt="lra5" loading="lazy">
-<img src="assets/lucy/media/real-track.jpg" alt="The kick-off: Track 3, Personal Companion" data-i18n-alt="lra6" loading="lazy">
+<img src="assets/lucy/media/real-team.jpg" alt="The team with Lucy at the final demo" data-i18n-alt="lra1" loading="lazy">
+<img src="assets/lucy/media/real-front.jpg" alt="Lucy, printed" data-i18n-alt="lra2" loading="lazy">
+<img src="assets/lucy/media/real-demo.jpg" alt="Lucy at the final demo" data-i18n-alt="lra3" loading="lazy">
+<img src="assets/lucy/media/real-build.jpg" alt="Building her at KIT nova" data-i18n-alt="lra4" loading="lazy">
+<img src="assets/lucy/media/real-pi.jpg" alt="Pi 5 and wiring in the base" data-i18n-alt="lra5" loading="lazy">
+<img src="assets/lucy/media/real-banner.jpg" alt="The team at KIT nova" data-i18n-alt="lra6" loading="lazy">
 </div>
-<p class="cap" data-i18n="lrc">Photos and clips from the weekend. The print came out in mint green; the 3D viewer above keeps the CAD’s colours.</p>
-<p class="lbl" data-i18n="ld">What she does</p><dl><div><dt data-i18n="ld1t">Watching</dt><dd data-i18n="ld1d">Her head and eyes follow the person in front of her. The pupils move first and the head follows, as an animal’s would.</dd></div><div><dt data-i18n="ld2t">Excited</dt><dd data-i18n="ld2d">Wave at her and her eyes go wide and sparkly for four seconds.</dd></div><div><dt data-i18n="ld3t">Angry</dt><dd data-i18n="ld3d">Pick up your phone and she glares at you, red-eyed, and makes a joke about it.</dd></div><div><dt data-i18n="ld4t">Happy</dt><dd data-i18n="ld4d">A friendly chat sets off six quickening wingbeats, a flutter and a bouncy landing.</dd></div><div><dt data-i18n="ld5t">Talking</dt><dd data-i18n="ld5d">Scan her QR code and talk to her on your phone. She answers in her own voice.</dd></div></dl>
+<p class="cap" data-i18n="lrc">The print is mint green; the viewer keeps the CAD colours.</p>
+<p class="lbl" data-i18n="ld">What she does</p><dl><div><dt data-i18n="ld1t">Watching</dt><dd data-i18n="ld1d">Head and eyes follow you. Eyes lead, head follows.</dd></div><div><dt data-i18n="ld2t">Excited</dt><dd data-i18n="ld2d">Wave and her eyes light up.</dd></div><div><dt data-i18n="ld3t">Angry</dt><dd data-i18n="ld3d">Pick up your phone and she glares.</dd></div><div><dt data-i18n="ld4t">Happy</dt><dd data-i18n="ld4d">A friendly chat makes her flap.</dd></div><div><dt data-i18n="ld5t">Talking</dt><dd data-i18n="ld5d">Scan her QR code and talk to her by phone.</dd></div></dl>
 <p class="lbl" data-i18n="how">How it works</p>
 <figure class="lucy-diagram">
 <svg viewBox="0 0 820 340" role="img" aria-labelledby="ldg" font-family="DM Mono, ui-monospace, monospace">
@@ -186,11 +186,11 @@ dd{margin:0}
 <text x="640" y="165">SPI 20 FPS</text><text x="444" y="229">face 10 Hz</text><text x="562" y="229" fill="#ff5b2e">lead 20 Hz</text><text x="640" y="271" fill="#ff5b2e">100 Hz</text>
 </g>
 </svg>
-<figcaption class="cap" data-i18n="ldc">Separate processes on the Pi, joined by fire-and-forget JSON over Unix sockets. The eyes decide what Lucy feels; the servos (orange, my part) follow them and tell the eyes where the head is about to turn.</figcaption>
+<figcaption class="cap" data-i18n="ldc">Processes on the Pi, linked by JSON over Unix sockets. Orange: the servo process, where my quintic paths run.</figcaption>
 </figure>
-<dl><div><dt data-i18n="lh1t">Vision</dt><dd data-i18n="lh1d">The OAK-D Lite in her mortarboard runs YOLOv8n on its own chip and finds people and phones, with stereo depth, 12.7 times a second. A palm model on the Pi spots a wave.</dd></div><div><dt data-i18n="lh2t">Eyes</dt><dd data-i18n="lh2d">One 20 FPS daemon draws both 1.8″ TFTs and picks the expression by priority: pat, phone, voice, tracking, idle. It uses 2–4 % of one core.</dd></div><div><dt data-i18n="lh3t">Following</dt><dd data-i18n="lh3d">Each camera reading becomes a bearing in the room, read against where the neck was when the frame was taken. An alpha–beta filter smooths it, and the camera’s delay is measured live (0.21 s).</dd></div><div><dt data-i18n="lh4t">Voice</dt><dd data-i18n="lh4d">Phone, then speech-to-text on the Pi (Canary 180M, 1.9 s), then Qwen2.5-1.5B on the Pi, then ElevenLabs, streamed phrase by phrase. The local model is the bottleneck: about 5 s to the first words.</dd></div><div><dt data-i18n="lh5t">Built</dt><dd data-i18n="lh5d">20 printed parts in three colours on Prusa CORE One printers, 28 heat-set inserts, a 21-page assembly manual. About 7,000 lines of code and 140 tests.</dd></div></dl>
-<p class="lbl" data-i18n="lmm">Motion: making it move like a bird</p>
-<p class="t" data-i18n="lmt">This was my part. The first version eased every move from a standstill, so each new camera reading, 13 a second, stopped the head and started it again: it jittered. Now every move is a fifth-degree polynomial that starts exactly where the joint is, with its position, speed and acceleration, and lands on the target. A path can be replaced halfway without a kink or a jolt. Wing strokes end already turning back, like a wingbeat turning over, and the next stroke picks that motion up. In simulation, peak acceleration fell from about 10,000 to 1,500 °/s² and jerk from about 200,000 to 6,000 °/s³.</p>
+<dl><div><dt data-i18n="lh1t">Vision</dt><dd data-i18n="lh1d">YOLOv8n on the camera’s chip finds people and phones, 12.7× a second.</dd></div><div><dt data-i18n="lh2t">Eyes</dt><dd data-i18n="lh2d">One daemon draws both TFTs at 20 FPS.</dd></div><div><dt data-i18n="lh3t">Following</dt><dd data-i18n="lh3d">Alpha–beta filter on camera bearings; delay measured live (0.21 s).</dd></div><div><dt data-i18n="lh4t">Voice</dt><dd data-i18n="lh4d">Phone → speech-to-text → Qwen2.5-1.5B on the Pi → ElevenLabs. About 5 s to reply.</dd></div><div><dt data-i18n="lh5t">Built</dt><dd data-i18n="lh5d">20 printed parts, a 21-page manual, about 7,000 lines of code.</dd></div></dl>
+<p class="lbl" data-i18n="lmm">Quintic paths (my part of the motion)</p>
+<p class="t" data-i18n="lmt">Restarting every move from standstill on each camera reading made her jitter. Now each move is a quintic that starts from the joint’s current position, speed and acceleration, so it can change mid-move without a jolt. Peak acceleration: ~10,000 → ~1,500 °/s².</p>
 <pre class="lucy-math" aria-label="Quintic path formulas">p(t) = c₀ + c₁t + c₂t² + c₃t³ + c₄t⁴ + c₅t⁵          h = p₁ − p₀
 c₀, c₁, c₂ = p₀, v₀, a₀/2                          <span>start where the joint is</span>
 c₃ = (20h − (8v₁ + 12v₀)T − (3a₀ − a₁)T²) / 2T³
@@ -200,11 +200,11 @@ a₁ = −k·h/T²                                        <span>a stroke ends tu
 T  = max(0.45 s, √(5.77·d / 1200), 1.875·d / 300)   <span>neck turn time for d degrees</span></pre>
 <figure class="lucy-chart">
 <canvas aria-label="Chart: neck angle and acceleration of the two controllers following the same visitor"></canvas>
-<figcaption class="cap"><span class="lk lk-v"></span><span data-i18n="lk1">visitor</span> <span class="lk lk-e"></span><span data-i18n="lk2">easing from standstill, peak</span> <b data-peak="ease"></b> °/s² <span class="lk lk-q"></span><span data-i18n="lk3">quintic + alpha–beta, peak</span> <b data-peak="quintic"></b> °/s² <button type="button" data-act="rerun" data-i18n="lk4">new walk</button><br><span data-i18n="lkc">Simulated: one walk, one camera (12.7 readings/s, 0.21 s late, noisy), two neck controllers.</span></figcaption>
+<figcaption class="cap"><span class="lk lk-v"></span><span data-i18n="lk1">visitor</span> <span class="lk lk-e"></span><span data-i18n="lk2">restart from standstill, peak</span> <b data-peak="ease"></b> °/s² <span class="lk lk-q"></span><span data-i18n="lk3">quintic, peak</span> <b data-peak="quintic"></b> °/s² <button type="button" data-act="rerun" data-i18n="lk4">new walk</button><br><span data-i18n="lkc">Simulated: same walk, same camera.</span></figcaption>
 </figure>
-<p class="lbl" data-i18n="ltm">Team</p><dl><div><dt>Tamanna Choudhry</dt><dd data-i18n="lt1">Vision: the OAK-D pipeline, detections into events, the live “Lucy’s View” page, the submission and the demo video.</dd></div><div><dt>Mayas Jain</dt><dd data-i18n="lt2">Voice: the whole phone-to-Pi stack, speech-to-text, personality and phone jokes. Also the eye daemon and renderer.</dd></div><div><dt>Ishan Diwani</dt><dd data-i18n="lt3">The first servo controller and the servo spec.</dd></div><div><dt>Krish Mehta</dt><dd data-i18n="lt4">CAD, printing and the assembly manual. The motion engine: quintic paths, following, moods. The system architecture.</dd></div></dl>
+<p class="lbl" data-i18n="ltm">Team</p><dl><div><dt>Tamanna Choudhry</dt><dd data-i18n="lt1">Vision, Lucy’s View, demo video.</dd></div><div><dt>Mayas Jain</dt><dd data-i18n="lt2">Voice and eye expressions.</dd></div><div><dt>Ishan Diwani</dt><dd data-i18n="lt3">Electronics and wiring, servo control, screen control.</dd></div><div><dt>Krish Mehta</dt><dd data-i18n="lt4">CAD, printing, quintic motion paths.</dd></div></dl>
 <p class="lbl" data-i18n="lwk">How I worked</p>
-<p class="t" data-i18n="lwt">With 48 hours, I worked through Claude Code. I set the direction, watched the robot and gave feedback in one line (“Remember: it’s a bird!”). Claude changed the code, deployed it to the Pi over Tailscale and committed. One loop took about ten minutes. The CAD was made the same way, overnight through the Fusion API: 20 printed parts and no clashes across 64 bodies. Across the repository, 54 of the 105 commits were co-written with Claude.</p>
+<p class="t" data-i18n="lwt">Through Claude Code: I set the direction and gave one-line feedback; Claude wrote, deployed and committed. The CAD was built the same way, via the Fusion API.</p>
 </section>
 <section id="p1">
 <div class="hd"><span class="no">02</span><h2 data-i18n="p1h">Shelf</h2><p class="meta" data-i18n="p1m">Personal project · 2026 · Autodesk Fusion · Leimholz (pine)</p></div>
@@ -242,7 +242,7 @@ var DE={
 title:"Krish Mehta – Projekte",
 eyebrow:"B.Sc. Mechatronik und Informationstechnik · KIT · Karlsruhe",
 doc:"Projekte",
-note:"<span>Hinweis</span>Diese Seite hat Jarvis geschrieben, mein persönlicher KI-Mitarbeiter (Abschnitt 06). Die Projekte in den Abschnitten 02–05 sind meine eigene Arbeit, ohne KI entworfen und gebaut. Lucy (01) ist ein Teamprojekt aus einem 48-Stunden-Hackathon, bei dem KI eines unserer Werkzeuge war: Claude Code hat beim Code und, über die Fusion-API, beim CAD geholfen. Für diese Seite hat die KI den Text geschrieben und den 3D-Viewer aus den CAD-Dateien gebaut.",
+note:"<span>Hinweis</span>Diese Seite hat Jarvis geschrieben, mein persönlicher KI-Mitarbeiter (Abschnitt 06). Die Projekte in den Abschnitten 02–05 sind meine eigene Arbeit, ohne KI entworfen und gebaut. Lucy (01) ist ein Hackathon-Teamprojekt, gebaut mit Claude Code. Die KI hat diese Seite und den 3D-Viewer erstellt.",
 p1h:"Regal",
 p1m:"Eigenes Projekt · 2026 · Autodesk Fusion · Leimholz (Kiefer)",
 p1t:"Ein Holzregal mit vier Böden, 648 × 450 × 1000 mm, parametrisch in Autodesk Fusion konstruiert und dann an einem Tag in meiner Garage gebaut, aus einer Zuschnittliste mit nur zwei Längen (Tischkreissäge, Winkelschleifer, einfaches Werkzeug). Keine Rückwand: Beide Seiten bleiben offen, stattdessen nehmen 48 Senkkopfschrauben (drei pro Verbindung) die Querkräfte auf. Das fertige Regal wackelt unter Last nicht.",
@@ -270,42 +270,42 @@ h2t:"Eine Quelle",h2d:"8 Formatvorgaben; 13 Skills verlinken darauf und kopieren
 h3t:"Zeitgesteuert",h3d:"18 Läufe am Tag, dazu ein täglicher Aufräumlauf.",
 h4t:"Fehler fallen auf",h4d:"Eine fehlende Datei stoppt den Lauf. Kein Raten.",
 lh:"Lucy – eine Roboter-Eule, die dich beobachtet",
-lm:"KA:IGNITE Hardware-Hackathon · KIT nova, Karlsruhe · 4.–6. Dez. 2026 · Viererteam · Raspberry Pi 5 · Python · Autodesk Fusion",
+lm:"KA:IGNITE-Hackathon, KIT · Dez. 2026 · Viererteam · Raspberry Pi 5 · Python · Fusion",
 lpa:"Lucy, eine blaue 3D-gedruckte Roboter-Eule mit schwarzem Doktorhut, in einem dunklen Studio",
 lr1:"Stimmung",lr2:"Hals",lr3:"Flügel",lr4:"Kameraverzögerung",
 lw1:"folgt dir",lw2:"folgt einem simulierten Besucher",
-lhint:"Bewege den Mauszeiger: Lucy folgt ihm.<br>Anklicken zum Streicheln · ziehen zum Drehen",
+lhint:"Maus bewegen: sie folgt.<br>Klicken zum Streicheln · ziehen zum Drehen",
 lb1:"Beobachten",lb2:"Fröhlich",lb3:"Wütend",lb4:"Traurig",lb5:"Ihr zuwinken",lb6:"Explosionsansicht",
 lx1:"OAK-D Lite · YOLOv8n auf dem Chip",lx2:"2 × 1,8″-TFT-Augen",lx3:"3 × STS3215-Servos · Hals, Flügel",lx5:"Raspberry Pi 5",lx9:"Flügel",
-lc:"Live-Modell aus unserem Fusion-CAD (Iteration 2): 20 Druckteile, darin Servos, Kamera, Pi und Displays. Kopf und Flügel laufen mit einer JavaScript-Portierung von Lucys eigenem Bewegungscode. Gespeist wird er von einer simulierten Kamera, die wie am Roboter 12,7 Messungen pro Sekunde liefert, jede 0,21 s alt. Die Augen nutzen die Geometrie ihres TFT-Renderers.",
-lt:"Eine Eule für den Schreibtisch, die dich bemerkt. Lucy folgt Besuchern mit Kopf und Augen, flattert, wenn sie sich freut, starrt dich böse an, wenn du dein Handy zückst, und antwortet über genau dieses Handy. Zu viert haben wir sie in 48 Stunden beim KA:IGNITE gebaut, dem Hardware-Hackathon des KIT (Track 3, Personal Companion): ein 3D-gedruckter Körper, ein Raspberry Pi 5, eine OAK-D-Lite-Kamera im Doktorhut, zwei 1,8″-Displays als Augen und drei Bus-Servos für Hals und Flügel.",
-lvl:"Demovideo des Teams · 1:23 · wird von YouTube abgespielt",
+lc:"Live-Modell aus unserem CAD, gesteuert von Lucys eigenem Bewegungscode.",
+lt:"Eine Schreibtisch-Eule, die dich beobachtet. Zu viert in 48 Stunden beim Hardware-Hackathon des KIT gebaut: gedruckter Körper, Raspberry Pi 5, OAK-D-Lite-Kamera, zwei TFT-Augen, drei Servos.",
+lvl:"Demovideo des Teams · 1:23 · YouTube",
 ld:"Was sie kann",
-ld1t:"Beobachten",ld1d:"Kopf und Augen folgen der Person vor ihr. Die Pupillen bewegen sich zuerst, dann folgt der Kopf, wie bei einem Tier.",
-ld2t:"Aufgeregt",ld2d:"Wink ihr zu, und ihre Augen werden für vier Sekunden groß und funkeln.",
-ld3t:"Wütend",ld3d:"Nimm dein Handy in die Hand, und sie starrt dich mit roten Augen an und macht einen Witz darüber.",
-ld4t:"Fröhlich",ld4d:"Ein freundliches Gespräch löst sechs immer schnellere Flügelschläge aus, dazu ein Flattern und eine federnde Landung.",
-ld5t:"Sprechen",ld5d:"Scanne ihren QR-Code und sprich über dein Handy mit ihr. Sie antwortet mit eigener Stimme.",
-ldc:"Getrennte Prozesse auf dem Pi, verbunden durch JSON-Nachrichten über Unix-Sockets, die nie auf eine Antwort warten. Die Augen entscheiden, was Lucy fühlt. Die Servos (orange, mein Teil) folgen ihnen und sagen den Augen, wohin sich der Kopf gleich dreht.",
-lh1t:"Sehen",lh1d:"Die OAK-D Lite im Doktorhut lässt YOLOv8n auf ihrem eigenen Chip laufen und findet Personen und Handys mit Stereotiefe, 12,7-mal pro Sekunde. Ein Handflächenmodell auf dem Pi erkennt ein Winken.",
-lh2t:"Augen",lh2d:"Ein Daemon mit 20 FPS zeichnet beide 1,8″-TFTs und wählt den Ausdruck nach Priorität: Streicheln, Handy, Stimme, Verfolgen, Ruhe. Er braucht 2–4 % eines Kerns.",
-lh3t:"Verfolgen",lh3d:"Jede Kameramessung wird zu einer Richtung im Raum, bezogen auf die Halsstellung zum Aufnahmezeitpunkt. Ein Alpha-Beta-Filter glättet sie, und die Verzögerung der Kamera wird live gemessen (0,21 s).",
-lh4t:"Stimme",lh4d:"Handy, dann Spracherkennung auf dem Pi (Canary 180M, 1,9 s), dann Qwen2.5-1.5B auf dem Pi, dann ElevenLabs, Satzteil für Satzteil gestreamt. Der Engpass ist das lokale Modell: etwa 5 s bis zu den ersten Worten.",
-lh5t:"Gebaut",lh5d:"20 Druckteile in drei Farben auf Prusa-CORE-One-Druckern, 28 Gewindeeinsätze, eine 21-seitige Montageanleitung. Rund 7.000 Zeilen Code und 140 Tests.",
-lmm:"Bewegung: damit sie sich wie ein Vogel bewegt",
-lmt:"Das war mein Teil. Die erste Version ließ jede Bewegung aus dem Stillstand anlaufen. Jede neue Kameramessung, 13 pro Sekunde, stoppte den Kopf also und startete ihn neu: Er zitterte. Jetzt ist jede Bewegung ein Polynom fünften Grades, das genau dort beginnt, wo das Gelenk gerade ist, mit Position, Geschwindigkeit und Beschleunigung, und am Ziel landet. Eine Bahn lässt sich mittendrin ersetzen, ohne Knick und ohne Ruck. Flügelschläge enden schon in der Umkehr, wie ein echter Flügelschlag, und der nächste Schlag nimmt diese Bewegung auf. In der Simulation sank die Spitzenbeschleunigung von etwa 10.000 auf 1.500 °/s² und der Ruck von etwa 200.000 auf 6.000 °/s³.",
-lk1:"Besucher",lk2:"Anlauf aus dem Stillstand, Spitze",lk3:"Quintik + Alpha-Beta, Spitze",lk4:"neuer Gang",
-lkc:"Simuliert: ein Gang, eine Kamera (12,7 Messungen/s, 0,21 s verspätet, verrauscht), zwei Halsregler.",
+ld1t:"Beobachten",ld1d:"Kopf und Augen folgen dir, die Augen zuerst.",
+ld2t:"Aufgeregt",ld2d:"Winken, und ihre Augen leuchten.",
+ld3t:"Wütend",ld3d:"Handy in der Hand, und sie starrt dich an.",
+ld4t:"Fröhlich",ld4d:"Ein nettes Gespräch, und sie flattert.",
+ld5t:"Sprechen",ld5d:"QR-Code scannen, per Handy mit ihr reden.",
+ldc:"Prozesse auf dem Pi, verbunden über JSON und Unix-Sockets. Orange: der Servoprozess mit meinen Quintik-Bahnen.",
+lh1t:"Sehen",lh1d:"YOLOv8n auf dem Kamerachip findet Personen und Handys, 12,7-mal pro Sekunde.",
+lh2t:"Augen",lh2d:"Ein Daemon zeichnet beide TFTs mit 20 FPS.",
+lh3t:"Verfolgen",lh3d:"Alpha-Beta-Filter auf den Kamerapeilungen; Verzögerung live gemessen (0,21 s).",
+lh4t:"Stimme",lh4d:"Handy → Spracherkennung → Qwen2.5-1.5B auf dem Pi → ElevenLabs. Etwa 5 s bis zur Antwort.",
+lh5t:"Gebaut",lh5d:"20 Druckteile, 21-seitige Anleitung, rund 7.000 Zeilen Code.",
+lmm:"Quintik-Bahnen (mein Teil der Bewegung)",
+lmt:"Jede Kameramessung startete die Bewegung neu aus dem Stillstand: Sie zitterte. Jetzt ist jede Bewegung ein Polynom fünften Grades ab Position, Geschwindigkeit und Beschleunigung des Gelenks und kann mittendrin ohne Ruck wechseln. Spitzenbeschleunigung: ~10.000 → ~1.500 °/s².",
+lk1:"Besucher",lk2:"Neustart aus Stillstand, Spitze",lk3:"Quintik, Spitze",lk4:"neuer Gang",
+lkc:"Simuliert: gleicher Gang, gleiche Kamera.",
 ltm:"Team",
-lt1:"Sehen: die OAK-D-Pipeline, Erkennungen als Ereignisse, die Live-Seite „Lucy’s View“, die Einreichung und das Demovideo.",
-lt2:"Stimme: der gesamte Weg vom Handy zum Pi, Spracherkennung, Persönlichkeit und Handy-Witze. Dazu der Augen-Daemon und -Renderer.",
-lt3:"Die erste Servosteuerung und die Servo-Spezifikation.",
-lt4:"CAD, Druck und Montageanleitung. Die Bewegungs-Engine: Quintik-Bahnen, Verfolgen, Stimmungen. Die Systemarchitektur.",
+lt1:"Sehen, Lucy’s View, Demovideo.",
+lt2:"Stimme und Augenausdrücke.",
+lt3:"Elektronik und Verkabelung, Servo- und Displaysteuerung.",
+lt4:"CAD, Druck, Quintik-Bewegungsbahnen.",
 lwk:"Wie ich gearbeitet habe",
-lwt:"Bei 48 Stunden habe ich über Claude Code gearbeitet. Ich habe die Richtung vorgegeben, den Roboter beobachtet und in einem Satz Rückmeldung gegeben („Remember: it’s a bird!“). Claude hat den Code geändert, ihn über Tailscale auf den Pi gespielt und committet. Eine Runde dauerte etwa zehn Minuten. Das CAD entstand genauso, über Nacht über die Fusion-API: 20 Druckteile und keine Kollisionen in 64 Körpern. Im gesamten Repository sind 54 der 105 Commits zusammen mit Claude entstanden.",
-lrr:"Der echte Roboter",lrv1:"Ihre Augen: zwei 1,8″-TFTs hinter der gedruckten Brille",lrv2:"Am Demotisch: „Lucy’s View“ hinter ihr zeigt, was sie sieht und fühlt",lrv3:"Auf dem Demotisch im KIT nova",
-lra1:"Die gedruckte Eule, mintgrün mit orangen Füßen und Brust, schwarzem Doktorhut und schwarzen Flügeln",lra2:"Lucy bei der Abschlussdemo unter der Folie: We stare at screens all day. Lucy stares back.",lra3:"Orange Teile frisch vom Druckbett",lra4:"Ein Teil im Druck auf einem Prusa CORE One",lra5:"Raspberry Pi 5 und Servoverkabelung im schwarzen Sockel",lra6:"Der Auftakt: Track 3, Personal Companion",
-lrc:"Fotos und Clips vom Wochenende. Gedruckt wurde sie in Mintgrün; der 3D-Viewer oben behält die Farben aus dem CAD.",
+lwt:"Über Claude Code: Ich gab die Richtung und kurzes Feedback vor, Claude schrieb, spielte auf und committete. Das CAD entstand genauso, über die Fusion-API.",
+lrr:"Der echte Roboter",lrv1:"Ihre TFT-Augen",lrv2:"Demo, dahinter Lucy’s View",lrv3:"Auf dem Demotisch",
+lra1:"Das Team mit Lucy bei der Abschlussdemo",lra2:"Lucy, gedruckt",lra3:"Lucy bei der Abschlussdemo",lra4:"Beim Bauen im KIT nova",lra5:"Pi 5 und Verkabelung im Sockel",lra6:"Das Team im KIT nova",
+lrc:"Gedruckt in Mintgrün; der Viewer zeigt die CAD-Farben.",
 a1:"CAD-Modell des Regals",
 a2a:"Beide Radstellungen, isometrisch",
 a2b:"Beide Radstellungen, Vorderansicht",
