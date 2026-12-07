@@ -119,7 +119,7 @@ dd{margin:0}
 <section id="lucy" class="lucy">
 <div class="hd"><span class="no">01</span><h2 data-i18n="lh">Lucy – a robot owl that watches you</h2><p class="meta" data-i18n="lm">KA:IGNITE hackathon, KIT · Dec 2026 · team of four · Raspberry Pi 5 · Python · Fusion</p></div>
 <div class="lucy-stage" data-model="assets/lucy/lucy.glb">
-<img class="ls-poster" src="assets/lucy/media/lucy-hero.jpg" alt="Lucy, a blue 3D-printed owl robot with a black mortarboard, in a dark studio" data-i18n-alt="lpa">
+<img class="ls-poster" src="assets/lucy/media/lucy-hero.jpg" alt="Lucy, a mint-green 3D-printed owl robot with a black mortarboard" data-i18n-alt="lpa">
 <canvas aria-label="Interactive 3D model of Lucy"></canvas>
 <div class="ls-read" aria-hidden="true"><span><b data-i18n="lr1">mood</b> <i data-read="mood">–</i></span><span><b data-i18n="lr2">neck</b> <i data-read="neck">+00.0°</i></span><span><b data-i18n="lr3">wing</b> <i data-read="wing">−10.0°</i></span><span class="ls-wide"><b data-i18n="lr4">camera delay</b> <i data-read="delay">0.18 s</i></span><span class="ls-who" data-read="who" data-who="sim"><em data-w="you" data-i18n="lw1">following you</em><em data-w="sim" data-i18n="lw2">following a simulated visitor</em><em data-w="demo">demo</em></span></div>
 <p class="ls-hint" data-i18n="lhint">Move the cursor: she follows.<br>Click to pat · drag to orbit</p>
@@ -148,7 +148,6 @@ dd{margin:0}
 <img src="assets/lucy/media/real-pi.jpg" alt="Pi 5 and wiring in the base" data-i18n-alt="lra5" loading="lazy">
 <img src="assets/lucy/media/real-banner.jpg" alt="The team at KIT nova" data-i18n-alt="lra6" loading="lazy">
 </div>
-<p class="cap" data-i18n="lrc">The print is mint green; the viewer keeps the CAD colours.</p>
 <p class="lbl" data-i18n="ld">What she does</p><dl><div><dt data-i18n="ld1t">Watching</dt><dd data-i18n="ld1d">Head and eyes follow you. Eyes lead, head follows.</dd></div><div><dt data-i18n="ld2t">Excited</dt><dd data-i18n="ld2d">Wave and her eyes light up.</dd></div><div><dt data-i18n="ld3t">Angry</dt><dd data-i18n="ld3d">Pick up your phone and she glares.</dd></div><div><dt data-i18n="ld4t">Happy</dt><dd data-i18n="ld4d">A friendly chat makes her flap.</dd></div><div><dt data-i18n="ld5t">Talking</dt><dd data-i18n="ld5d">Scan her QR code and talk to her by phone.</dd></div></dl>
 <p class="lbl" data-i18n="how">How it works</p>
 <figure class="lucy-diagram">
@@ -202,7 +201,7 @@ T  = max(0.45 s, √(5.77·d / 1200), 1.875·d / 300)   <span>neck turn time for
 <canvas aria-label="Chart: neck angle and acceleration of the two controllers following the same visitor"></canvas>
 <figcaption class="cap"><span class="lk lk-v"></span><span data-i18n="lk1">visitor</span> <span class="lk lk-e"></span><span data-i18n="lk2">restart from standstill, peak</span> <b data-peak="ease"></b> °/s² <span class="lk lk-q"></span><span data-i18n="lk3">quintic, peak</span> <b data-peak="quintic"></b> °/s² <button type="button" data-act="rerun" data-i18n="lk4">new walk</button><br><span data-i18n="lkc">Simulated: same walk, same camera.</span></figcaption>
 </figure>
-<p class="lbl" data-i18n="ltm">Team</p><dl><div><dt>Tamanna Choudhry</dt><dd data-i18n="lt1">Vision, Lucy’s View, demo video.</dd></div><div><dt>Mayas Jain</dt><dd data-i18n="lt2">Voice and eye expressions.</dd></div><div><dt>Ishan Diwani</dt><dd data-i18n="lt3">Electronics and wiring, servo control, screen control.</dd></div><div><dt>Krish Mehta</dt><dd data-i18n="lt4">CAD, printing, quintic motion paths.</dd></div></dl>
+<p class="lbl" data-i18n="ltm">Team</p><p class="t">Tamanna Choudhry · Mayas Jain · Ishan Diwani · Krish Mehta</p><p class="t" data-i18n="lt4">My part: CAD, printing, quintic paths.</p>
 <p class="lbl" data-i18n="lwk">How I worked</p>
 <p class="t" data-i18n="lwt">Through Claude Code: I set the direction and gave one-line feedback; Claude wrote, deployed and committed. The CAD was built the same way, via the Fusion API.</p>
 </section>
@@ -271,7 +270,7 @@ h3t:"Zeitgesteuert",h3d:"18 Läufe am Tag, dazu ein täglicher Aufräumlauf.",
 h4t:"Fehler fallen auf",h4d:"Eine fehlende Datei stoppt den Lauf. Kein Raten.",
 lh:"Lucy – eine Roboter-Eule, die dich beobachtet",
 lm:"KA:IGNITE-Hackathon, KIT · Dez. 2026 · Viererteam · Raspberry Pi 5 · Python · Fusion",
-lpa:"Lucy, eine blaue 3D-gedruckte Roboter-Eule mit schwarzem Doktorhut, in einem dunklen Studio",
+lpa:"Lucy, eine mintgrüne 3D-gedruckte Roboter-Eule mit schwarzem Doktorhut",
 lr1:"Stimmung",lr2:"Hals",lr3:"Flügel",lr4:"Kameraverzögerung",
 lw1:"folgt dir",lw2:"folgt einem simulierten Besucher",
 lhint:"Maus bewegen: sie folgt.<br>Klicken zum Streicheln · ziehen zum Drehen",
@@ -297,15 +296,11 @@ lmt:"Jede Kameramessung startete die Bewegung neu aus dem Stillstand: Sie zitter
 lk1:"Besucher",lk2:"Neustart aus Stillstand, Spitze",lk3:"Quintik, Spitze",lk4:"neuer Gang",
 lkc:"Simuliert: gleicher Gang, gleiche Kamera.",
 ltm:"Team",
-lt1:"Sehen, Lucy’s View, Demovideo.",
-lt2:"Stimme und Augenausdrücke.",
-lt3:"Elektronik und Verkabelung, Servo- und Displaysteuerung.",
-lt4:"CAD, Druck, Quintik-Bewegungsbahnen.",
+lt4:"Mein Teil: CAD, Druck, Quintik-Bahnen.",
 lwk:"Wie ich gearbeitet habe",
 lwt:"Über Claude Code: Ich gab die Richtung und kurzes Feedback vor, Claude schrieb, spielte auf und committete. Das CAD entstand genauso, über die Fusion-API.",
 lrr:"Der echte Roboter",lrv1:"Ihre TFT-Augen",lrv2:"Demo, dahinter Lucy’s View",lrv3:"Auf dem Demotisch",
 lra1:"Das Team mit Lucy bei der Abschlussdemo",lra2:"Lucy, gedruckt",lra3:"Lucy bei der Abschlussdemo",lra4:"Beim Bauen im KIT nova",lra5:"Pi 5 und Verkabelung im Sockel",lra6:"Das Team im KIT nova",
-lrc:"Gedruckt in Mintgrün; der Viewer zeigt die CAD-Farben.",
 a1:"CAD-Modell des Regals",
 a2a:"Beide Radstellungen, isometrisch",
 a2b:"Beide Radstellungen, Vorderansicht",

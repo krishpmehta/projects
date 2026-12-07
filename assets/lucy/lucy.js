@@ -461,7 +461,8 @@ class Eyes {
 
 // -------------------------------------------------------------------------------- scene --
 const HEAD = /^(P04|P05|P05B|P06|P06B|P07|F1|F3|REF_OAK-D-Lite|REF_TFT18)/;
-const COLORS = { 'Owl Blue': 0x96bee1, 'Owl Black': 0x232328, 'Owl Orange': 0xe68c1e };
+const COLORS = { 'Owl Blue': 0xa2d5bb,  // printed in mint green; the CAD calls it blue
+  'Owl Black': 0x232328, 'Owl Orange': 0xe68c1e };
 // exploded view: offsets in mm (three.js axes: x right, y up, z towards the viewer)
 const EXPLODE = [
   [/^P01/, [0, 0, 0]], [/^F4/, [0, 0, 55]], [/^P03/, [0, -24, 0]], [/^P11|^P12/, [0, -46, 0]],
